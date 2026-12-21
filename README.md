@@ -1,6 +1,6 @@
-# Johnpaul Unazi Ogah
+# Johnpaul Ogah
 
-Academic website for Johnpaul Unazi Ogah: AI safety and security research.
+Academic website for Johnpaul Ogah: AI safety and security research.
 
 <https://jpogah.github.io/>
 

@@ -169,6 +169,5 @@ pre {
 
 @media (max-width: 520px) {
   .site-nav { gap: 0.85rem; font-size: 0.85rem; }
-  .brand-full { display: none; }
   .intro { padding-top: 3rem; }
 }
