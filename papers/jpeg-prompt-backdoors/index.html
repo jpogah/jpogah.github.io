@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers? · Johnpaul Ogah</title>
+    <meta
+      name="description"
+      content="Tests whether lossy JPEG compression weakens prompt backdoors in medical vision-language classifiers across 15 model–dataset pairs, against both a baseline and a compression-aware adaptive backdoor."
+    />
+    <link rel="canonical" href="https://jpogah.github.io/papers/jpeg-prompt-backdoors/" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../styles.css" />
+
+    <!-- Highwire Press tags, read by Google Scholar -->
+    <meta name="citation_title" content="Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?" />
+    <meta name="citation_author" content="Ogah, Johnpaul" />
+    <meta name="citation_publication_date" content="2026/12/18" />
+    <meta name="citation_arxiv_id" content="2612.30024" />
+    <meta name="citation_doi" content="10.48550/arXiv.2612.30024" />
+    <meta name="citation_pdf_url" content="https://jpogah.github.io/papers/ogah2026-jpeg-prompt-backdoors.pdf" />
+    <meta name="citation_abstract_html_url" content="https://jpogah.github.io/papers/jpeg-prompt-backdoors/" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?" />
+    <meta property="og:description" content="Compression alone offers limited protection against an adaptive prompt backdoor. Johnpaul Ogah, arXiv 2026." />
+    <meta property="og:url" content="https://jpogah.github.io/papers/jpeg-prompt-backdoors/" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="../../">Johnpaul <span class="brand-full">Unazi </span>Ogah</a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="../../#research">Research</a>
+          <a href="../../#publications">Publications</a>
+          <a href="../../#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="paper-head">
+        <p class="eyebrow">Preprint · arXiv:2612.30024 · December 2026</p>
+        <h1>Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?</h1>
+        <p class="authors"><strong>Johnpaul Ogah</strong> · Independent Researcher</p>
+        <div class="pub-actions">
+          <a class="btn btn-primary" href="../ogah2026-jpeg-prompt-backdoors.pdf" download>Download PDF</a>
+          <a class="btn" href="https://arxiv.org/abs/2612.30024" rel="noopener" target="_blank">arXiv ↗</a>
+          <a class="btn" href="https://doi.org/10.48550/arXiv.2612.30024" rel="noopener" target="_blank">DOI ↗</a>
+        </div>
+      </div>
+
+      <section class="abstract" aria-labelledby="abstract-title">
+        <h2 id="abstract-title">Abstract</h2>
+        <p>
+          Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images?
+          We test 15 combinations of vision-language classifiers and datasets in pathology and chest
+          radiography. We test compression with the Joint Photographic Experts Group standard. We compare a
+          baseline prompt backdoor with an adaptive variant trained to anticipate compression. For each of
+          three runs, we record the highest tested quality at which the trigger elicits the target label on
+          fewer than half of images from other classes. We select the median quality if all three runs
+          qualify and the lower quality if only two do. A pair passes if at least two runs qualify and mean
+          clean accuracy across all three at the selected quality drops by at most five percentage points
+          from its uncompressed value.
+        </p>
+        <p>
+          With 4:2:0 chroma subsampling, 6 of the 15 model-dataset pairs met both criteria for reducing
+          attack success and preserving clean accuracy against the baseline backdoor. None met both when
+          the backdoor was trained to anticipate compression. In two of the six, mean attack success still
+          exceeds 50% at the selected quality. At the six baseline settings, mean adaptive attack success
+          ranges from 78.7% to 100%. On the Kather colorectal tissue dataset at the highest quality,
+          baseline attack success falls by 10.9 to 25.3 percentage points with reduced color resolution and
+          changes by less than 0.1 percentage points with full color resolution. We select and evaluate
+          quality on the same test images. Compression alone offers limited protection against this
+          adaptive backdoor.
+        </p>
+        <p class="keywords">
+          <strong>Index terms:</strong> backdoor attacks, image compression, JPEG, medical imaging, prompt
+          learning, vision-language models.
+        </p>
+      </section>
+
+      <section aria-labelledby="cite-title">
+        <h2 id="cite-title">Citation</h2>
+        <p>Johnpaul Ogah. Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers? <em>arXiv preprint arXiv:2612.30024</em>, 2026.</p>
+        <pre id="bib">@misc{ogah2026jpeg,
+  title         = {Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?},
+  author        = {Ogah, Johnpaul},
+  year          = {2026},
+  eprint        = {2612.30024},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.30024},
+  url           = {https://arxiv.org/abs/2612.30024}
+}</pre>
+        <div class="copy-row"><button class="btn" type="button" data-copy="bib">Copy BibTeX</button></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 Johnpaul Unazi Ogah</p>
+        <nav aria-label="Footer">
+          <a href="../../">Home</a>
+          <a href="#">Back to top ↑</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const text = document.getElementById(button.dataset.copy).textContent;
+          try {
+            await navigator.clipboard.writeText(text);
+            button.textContent = "Copied";
+          } catch {
+            button.textContent = "Select and copy above";
+          }
+          setTimeout(() => (button.textContent = "Copy BibTeX"), 2000);
+        });
+      });
+    </script>
+  </body>
+</html>

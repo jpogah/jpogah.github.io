@@ -3,19 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Johnpaul Unazi Ogah · AI Safety &amp; Security Research</title>
     <meta
       name="description"
-      content="Johnpaul Unazi Ogah is an AI researcher interested in machine learning, language models, reasoning systems, and responsible AI."
+      content="Johnpaul Unazi Ogah is an independent AI safety and security researcher and M.S. student in Computer Science at Georgia Tech, working on backdoor attacks, adversarial machine learning, and the robustness of multimodal models."
     />
-    <meta name="theme-color" content="#10110f" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Johnpaul Unazi Ogah — AI Researcher" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Johnpaul Unazi Ogah · AI Safety &amp; Security Research" />
     <meta
       property="og:description"
-      content="AI researcher working on intelligent systems that learn, reason, and adapt."
+      content="Independent AI safety and security researcher. Backdoor attacks, adversarial ML, and robustness of multimodal models."
     />
     <meta property="og:url" content="https://jpogah.github.io/" />
-    <title>Johnpaul Unazi Ogah — AI Researcher</title>
     <link rel="canonical" href="https://jpogah.github.io/" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
@@ -24,104 +25,152 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Johnpaul Unazi Ogah",
+        "alternateName": "Johnpaul Ogah",
         "url": "https://jpogah.github.io/",
-        "sameAs": ["https://github.com/jpogah"],
-        "jobTitle": "AI Researcher",
-        "knowsAbout": [
-          "Artificial intelligence",
-          "Machine learning",
-          "Language models",
-          "AI reasoning",
-          "Responsible AI"
-        ]
+        "jobTitle": "Independent AI Safety and Security Researcher",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Georgia Institute of Technology" },
+        "sameAs": [
+          "https://scholar.google.com/citations?user=MCx_kUUAAAAJ",
+          "https://github.com/jpogah",
+          "https://www.linkedin.com/in/johnpaul-ogah/"
+        ],
+        "knowsAbout": ["AI safety", "AI security", "Adversarial machine learning", "Multimodal AI", "Model robustness"]
       }
     </script>
   </head>
   <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <a class="identity" href="./" aria-label="Johnpaul Unazi Ogah, home">
-          <span class="identity-mark" aria-hidden="true">JO</span>
-          <span>Johnpaul Unazi Ogah</span>
-        </a>
-        <a class="header-link" href="https://github.com/jpogah" target="_blank" rel="noreferrer">
-          GitHub <span aria-hidden="true">↗</span>
-        </a>
-      </header>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="./">Johnpaul <span class="brand-full">Unazi </span>Ogah</a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
 
-      <main>
-        <section class="hero" aria-labelledby="page-title">
-          <div class="hero-copy">
-            <p class="eyebrow">AI researcher</p>
-            <h1 id="page-title">Johnpaul<br />Unazi Ogah</h1>
-            <p class="intro">
-              I study intelligent systems that can learn, reason, and adapt. My interests
-              include machine learning, language models, AI reasoning, and responsible
-              evaluation.
-            </p>
-            <div class="actions">
-              <a class="primary-link" href="https://github.com/jpogah" target="_blank" rel="noreferrer">
-                View GitHub <span aria-hidden="true">↗</span>
-              </a>
-            </div>
+    <main class="wrap">
+      <div class="intro">
+        <p class="eyebrow">AI safety &amp; security</p>
+        <h1>Johnpaul Unazi Ogah</h1>
+        <p class="role">Independent AI Safety and Security Researcher · M.S. Computer Science, Georgia Tech</p>
+        <p class="bio">
+          I study how machine learning systems can be made to fail on purpose, and what it takes to
+          stop them. My work focuses on backdoor attacks, adversarial machine learning, and the
+          robustness of multimodal models, with an emphasis on high-stakes settings such as medical
+          imaging.
+        </p>
+        <p class="bio">
+          I care about measuring defenses honestly: testing them against attackers who know the defense
+          is there, and reporting where they break as clearly as where they hold.
+        </p>
+        <ul class="links" aria-label="Profiles">
+          <li><a href="https://scholar.google.com/citations?user=MCx_kUUAAAAJ&amp;hl=en" rel="me noopener" target="_blank">Google Scholar ↗</a></li>
+          <li><a href="https://github.com/jpogah" rel="me noopener" target="_blank">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/johnpaul-ogah/" rel="me noopener" target="_blank">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research interests</h2>
+        <ul class="themes">
+          <li>
+            <h3>Backdoors &amp; data poisoning</h3>
+            <p>How hidden triggers get planted in models, including through lightweight adaptation such as prompt learning, and whether they can be detected or removed.</p>
+          </li>
+          <li>
+            <h3>Adaptive evaluation of defenses</h3>
+            <p>Stress-testing proposed defenses against attackers who anticipate them, so reported protection reflects realistic threat models.</p>
+          </li>
+          <li>
+            <h3>Multimodal &amp; vision-language models</h3>
+            <p>Security of models that combine images and text, where attacks can hide in either modality or in the prompts that connect them.</p>
+          </li>
+          <li>
+            <h3>Robustness in high-stakes domains</h3>
+            <p>Failure modes of AI in clinical and other safety-critical settings, where a quiet error can matter more than an obvious one.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="pubs-title">
+        <h2 id="pubs-title">Publications</h2>
+
+        <article class="pub">
+          <div class="pub-meta">
+            <span class="tag">Preprint</span>
+            <span>December 2026</span>
+            <span>·</span>
+            <span>cs.CV, cs.LG</span>
           </div>
-
-          <div class="signal" aria-hidden="true">
-            <div class="signal-meta">
-              <span>RESEARCH / AI</span>
-              <span>JO / 2026</span>
-            </div>
-            <svg viewBox="0 0 620 520">
-              <g class="grid-lines">
-                <path d="M40 80H580M40 190H580M40 300H580M40 410H580" />
-                <path d="M120 40V470M260 40V470M400 40V470M540 40V470" />
-              </g>
-              <path class="signal-line signal-line-muted" d="M45 375C126 375 121 139 222 139S310 364 398 364 475 216 575 216" />
-              <path class="signal-line signal-line-live" d="M45 375C126 375 121 139 222 139S310 364 398 364 475 216 575 216" />
-              <circle cx="45" cy="375" r="8" />
-              <circle class="accent-node" cx="222" cy="139" r="10" />
-              <circle cx="398" cy="364" r="8" />
-              <circle cx="575" cy="216" r="8" />
-              <text x="38" y="418">LEARN</text>
-              <text x="202" y="100">REASON</text>
-              <text x="370" y="405">TEST</text>
-              <text text-anchor="end" x="582" y="176">ADAPT</text>
-            </svg>
-            <div class="signal-caption">
-              <span>machine learning</span>
-              <span>reasoning</span>
-              <span>evaluation</span>
-            </div>
+          <h3><a href="./papers/jpeg-prompt-backdoors/">Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?</a></h3>
+          <p class="authors"><strong>Johnpaul Ogah</strong></p>
+          <p class="venue">arXiv preprint arXiv:2612.30024, 2026</p>
+          <p class="tldr">
+            Across 15 model–dataset pairs in pathology and chest radiography, JPEG compression weakened a
+            baseline prompt backdoor while preserving clean accuracy in 6 pairs, and in none once the
+            backdoor was trained to anticipate compression. Compression alone offers limited protection
+            against an adaptive attacker.
+          </p>
+          <div class="pub-actions">
+            <a class="btn btn-primary" href="./papers/ogah2026-jpeg-prompt-backdoors.pdf" download>Download PDF</a>
+            <a class="btn" href="https://arxiv.org/abs/2612.30024" rel="noopener" target="_blank">arXiv ↗</a>
+            <a class="btn" href="./papers/jpeg-prompt-backdoors/">Abstract</a>
           </div>
-        </section>
+          <details class="bibtex">
+            <summary>BibTeX</summary>
+            <pre id="bib-ogah2026jpeg">@misc{ogah2026jpeg,
+  title         = {Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?},
+  author        = {Ogah, Johnpaul},
+  year          = {2026},
+  eprint        = {2612.30024},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.30024},
+  url           = {https://arxiv.org/abs/2612.30024}
+}</pre>
+            <div class="copy-row"><button class="btn" type="button" data-copy="bib-ogah2026jpeg">Copy BibTeX</button></div>
+          </details>
+        </article>
+      </section>
 
-        <section class="interests" aria-labelledby="interests-title">
-          <p class="section-label">Current interests</p>
-          <h2 id="interests-title">Research areas</h2>
-          <ul>
-            <li><span>01</span>Machine learning</li>
-            <li><span>02</span>Language models</li>
-            <li><span>03</span>AI reasoning</li>
-            <li><span>04</span>Intelligent systems</li>
-            <li><span>05</span>Responsible evaluation</li>
-          </ul>
-        </section>
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <dl class="facts">
+          <dt>Position</dt>
+          <dd>Independent AI Safety and Security Researcher</dd>
+          <dt>Education</dt>
+          <dd>M.S. in Computer Science, Georgia Institute of Technology (in progress)</dd>
+          <dt>Interests</dt>
+          <dd>AI safety, AI security, adversarial machine learning, multimodal AI, model robustness</dd>
+        </dl>
+      </section>
+    </main>
 
-        <section class="availability" aria-labelledby="availability-title">
-          <p class="section-label">Public work</p>
-          <h2 id="availability-title">Research updates will appear here when they are ready.</h2>
-          <p>For now, follow my public code and activity on GitHub.</p>
-          <a href="https://github.com/jpogah" target="_blank" rel="noreferrer">
-            github.com/jpogah <span aria-hidden="true">↗</span>
-          </a>
-        </section>
-      </main>
-
-      <footer class="site-footer">
+    <footer class="site-footer">
+      <div class="wrap">
         <p>© 2026 Johnpaul Unazi Ogah</p>
-        <a href="./daily-nigeria-news/contact/">App support</a>
-        <a href="#page-title">Back to top ↑</a>
-      </footer>
-    </div>
+        <nav aria-label="Footer">
+          <a href="./daily-nigeria-news/contact/">App support</a>
+          <a href="#">Back to top ↑</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const text = document.getElementById(button.dataset.copy).textContent;
+          try {
+            await navigator.clipboard.writeText(text);
+            button.textContent = "Copied";
+          } catch {
+            button.textContent = "Select and copy above";
+          }
+          setTimeout(() => (button.textContent = "Copy BibTeX"), 2000);
+        });
+      });
+    </script>
   </body>
 </html>
