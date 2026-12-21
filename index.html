@@ -6,7 +6,7 @@
     <title>Johnpaul Unazi Ogah · AI Safety &amp; Security Research</title>
     <meta
       name="description"
-      content="Johnpaul Unazi Ogah is an independent AI safety and security researcher and M.S. student in Computer Science at Georgia Tech, working on backdoor attacks, adversarial machine learning, and the robustness of multimodal models."
+      content="Johnpaul Unazi Ogah is an independent AI safety and security researcher and M.S. student in Computer Science at Georgia Tech, working on interpretability, backdoor attacks, adversarial machine learning, and the robustness of multimodal models."
     />
     <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Johnpaul Unazi Ogah · AI Safety &amp; Security Research" />
     <meta
       property="og:description"
-      content="Independent AI safety and security researcher. Backdoor attacks, adversarial ML, and robustness of multimodal models."
+      content="Independent AI safety and security researcher. Interpretability, backdoor attacks, adversarial ML, and robustness of multimodal models."
     />
     <meta property="og:url" content="https://jpogah.github.io/" />
     <link rel="canonical" href="https://jpogah.github.io/" />
@@ -34,7 +34,7 @@
           "https://github.com/jpogah",
           "https://www.linkedin.com/in/johnpaul-ogah/"
         ],
-        "knowsAbout": ["AI safety", "AI security", "Adversarial machine learning", "Multimodal AI", "Model robustness"]
+        "knowsAbout": ["Interpretability", "AI safety", "AI security", "Adversarial machine learning", "Multimodal AI", "Model robustness"]
       }
     </script>
   </head>
@@ -52,14 +52,18 @@
 
     <main class="wrap">
       <div class="intro">
-        <p class="eyebrow">AI safety &amp; security</p>
+        <p class="eyebrow">Interpretability · AI safety &amp; security</p>
         <h1>Johnpaul Unazi Ogah</h1>
         <p class="role">Independent AI Safety and Security Researcher · M.S. Computer Science, Georgia Tech</p>
         <p class="bio">
           I study how machine learning systems can be made to fail on purpose, and what it takes to
-          stop them. My work focuses on backdoor attacks, adversarial machine learning, and the
-          robustness of multimodal models, with an emphasis on high-stakes settings such as medical
-          imaging.
+          stop them. My work spans backdoor attacks, adversarial machine learning, and the robustness
+          of multimodal models, with an emphasis on high-stakes settings such as medical imaging.
+        </p>
+        <p class="bio">
+          I also work on interpretability, which I see as a foundation for AI safety. If we can read
+          what a model is computing and why, we can check its behavior directly instead of inferring it
+          from outputs alone, and catch hidden behaviors such as backdoors that ordinary testing misses.
         </p>
         <p class="bio">
           I care about measuring defenses honestly: testing them against attackers who know the defense
@@ -75,6 +79,10 @@
       <section id="research" aria-labelledby="research-title">
         <h2 id="research-title">Research interests</h2>
         <ul class="themes">
+          <li class="theme-featured">
+            <h3>Interpretability for AI safety</h3>
+            <p>Methods that explain what a model is representing and intending in human-readable terms, and that are faithful enough to rely on. I'm especially interested in using interpretability to surface hidden or unintended behaviors, connecting it to my security work.</p>
+          </li>
           <li>
             <h3>Backdoors &amp; data poisoning</h3>
             <p>How hidden triggers get planted in models, including through lightweight adaptation such as prompt learning, and whether they can be detected or removed.</p>
@@ -143,7 +151,7 @@
           <dt>Education</dt>
           <dd>M.S. in Computer Science, Georgia Institute of Technology (in progress)</dd>
           <dt>Interests</dt>
-          <dd>AI safety, AI security, adversarial machine learning, multimodal AI, model robustness</dd>
+          <dd>Interpretability, AI safety, AI security, adversarial machine learning, multimodal AI, model robustness</dd>
         </dl>
       </section>
     </main>
